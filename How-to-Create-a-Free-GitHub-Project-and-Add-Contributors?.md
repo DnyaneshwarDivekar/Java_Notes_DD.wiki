@@ -5,12 +5,12 @@
 
 ## Index
 
-1. [[Create a GitHub Account](https://chatgpt.com/#1-create-a-github-account)](#1-create-a-github-account)
-2. [[Create a New Repository](https://chatgpt.com/#2-create-a-new-repository)](#2-create-a-new-repository)
-3. [[Clone the Repository Locally (Optional)](https://chatgpt.com/#3-clone-the-repository-locally-optional)](#3-clone-the-repository-locally-optional)
-4. [[Add Project Files](https://chatgpt.com/#4-add-project-files)](#4-add-project-files)
-5. [[Add Contributors](https://chatgpt.com/#5-add-contributors)](#5-add-contributors)
-6. [[Contributors Receive Invitation](https://chatgpt.com/#6-contributors-receive-invitation)](#6-contributors-receive-invitation)
+1. [Create a GitHub Account](#1-create-a-github-account)
+2. [Create a New Repository](#2-create-a-new-repository)
+3. [Clone the Repository Locally (Optional)](#3-clone-the-repository-locally-optional)
+4. [Add Project Files](#4-add-project-files)
+5. [Add Contributors](#5-add-contributors)
+6. [Contributors Receive Invitation](#6-contributors-receive-invitation)
 
 ---
 
